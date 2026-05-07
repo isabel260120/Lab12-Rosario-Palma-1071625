@@ -27,5 +27,4 @@ public class Producto {
         return "ID: " + key + ", Nombre producto: " + nombre + ", Precio: " + precio;
     }
 
-
 }
